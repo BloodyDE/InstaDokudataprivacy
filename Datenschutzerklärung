@@ -1,0 +1,72 @@
+Datenschutzerklärung für die App „InstaDoku“
+1. Verantwortlicher
+
+Verantwortlich für die Datenverarbeitung in dieser App:
+
+Linus Thamm
+
+2. Erhobene Daten
+
+Die App „InstaDoku“ dient zur Dokumentation von Ereignissen und Mängeln auf Baustellen oder Projekten.
+
+Dabei können folgende Daten vom Nutzer eingegeben oder erzeugt werden:
+
+Projektinformationen (z. B. Projektname, Deck, Raum)
+
+Kategorien und Prioritäten
+
+Freitextbeschreibungen
+
+Fotos zur Dokumentation
+
+Zeitstempel der Erstellung
+
+optionale Deadlines
+
+Diese Daten werden ausschließlich zur Dokumentation innerhalb der App verwendet.
+
+3. Speicherung der Daten
+
+Alle Daten werden lokal auf dem Gerät des Nutzers gespeichert.
+
+Die App überträgt keine Daten automatisch an externe Server.
+
+Der Nutzer kann die Daten manuell exportieren (z. B. als JSON oder PDF).
+
+4. Berechtigungen der App
+
+Die App benötigt folgende Berechtigungen:
+
+Kamera
+Zur Aufnahme von Fotos zur Dokumentation von Ereignissen.
+
+Dateispeicher
+Zum Speichern und Exportieren von Dokumentationsdateien (z. B. JSON oder PDF).
+
+Diese Berechtigungen werden ausschließlich für die oben genannten Funktionen verwendet.
+
+5. Weitergabe von Daten
+
+Es erfolgt keine automatische Weitergabe von Daten an Dritte.
+
+Exportierte Dateien werden nur dann weitergegeben, wenn der Nutzer diese aktiv selbst versendet (z. B. per E-Mail).
+
+6. Rechte der Nutzer
+
+Nutzer haben gemäß DSGVO folgende Rechte:
+
+Auskunft über gespeicherte Daten
+
+Berichtigung unrichtiger Daten
+
+Löschung der Daten
+
+Einschränkung der Verarbeitung
+
+Da alle Daten lokal gespeichert werden, können diese jederzeit direkt durch den Nutzer gelöscht werden.
+
+7. Änderungen dieser Datenschutzerklärung
+
+Diese Datenschutzerklärung kann bei Änderungen der App angepasst werden.
+
+Stand: März 2026
